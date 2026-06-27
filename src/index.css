@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap");
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --ink: #151515;
+  --gray: #767676;
+  --accent: #00ff00;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.hover-accent {
+  transition: color 0.15s ease;
+}
+.hover-accent:hover {
+  color: var(--accent);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.work-description,
+.work-description * {
+  color: var(--gray) !important;
+  font-family: "Inter", Arial, sans-serif !important;
+  font-weight: 300;
+}
+.work-description strong {
+  color: var(--ink) !important;
+  font-weight: 700 !important;
+}
+.work-description em {
+  font-style: italic;
+}
+.work-description blockquote {
+  margin: 1rem 0;
+}
+
+.on-photo .work-description,
+.on-photo .work-description * {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+.on-photo .work-description strong {
+  color: #ffffff !important;
+}
+
+.icon-accent {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  background-color: var(--accent);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
