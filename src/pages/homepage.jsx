@@ -125,7 +125,7 @@ export default function Homepage() {
           className="absolute -top-[15%] -left-[15%] w-[55%] h-[55%] rounded-full mix-blend-screen"
           style={{
             background:
-              "radial-gradient(circle, rgba(200,35,55,0.3) 0%, rgba(200,35,55,0) 75%)",
+              "radial-gradient(circle, rgba(200,35,55,0.1) 0%, rgba(200,35,55,0) 75%)",
             filter: "blur(90px)",
           }}
         />
@@ -182,20 +182,19 @@ export default function Homepage() {
       </div>
 
 
+      <div className="absolute inset-0 bg-black/10" />
+
       <div
-        className="absolute pointer-events-none mix-blend-screen"
+        className="absolute pointer-events-none"
         style={{
           top: "0%",
-          left: "62%",
-          width: "20%",
-          height: "22%",
+          right: "0%",
+          width: "58%",
+          height: "100%",
           background:
-            "radial-gradient(ellipse 60% 65% at 50% 40%, rgba(200,35,55,0.08) 0%, rgba(200,35,55,0) 70%)",
-          filter: "blur(35px)",
+            "radial-gradient(ellipse 75% 65% at 78% 35%, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0) 100%)",
         }}
       />
-
-      <div className="absolute inset-0 bg-black/10" />
 
       <div className="relative h-full flex flex-col md:flex-row">
         <div
@@ -227,9 +226,19 @@ export default function Homepage() {
           className="flex-1 flex flex-col items-center md:items-end justify-start md:justify-center px-6 md:pr-16 py-6 md:py-12"
           onMouseLeave={() => setHovered(null)}
         >
-          <p className="text-white/90 mb-16 text-sm md:text-base font-bold max-w-md text-right">
-            Performance and choreography by Escarleth Romo Pozo - the body as
-            a site of transformation.
+          <p className="mb-16 text-sm md:text-base font-bold max-w-md text-right self-end mr-0 md:mr-[-2rem]">
+            <span
+              className="text-black"
+              style={{
+                backgroundColor: "var(--accent)",
+                boxDecorationBreak: "clone",
+                WebkitBoxDecorationBreak: "clone",
+                padding: "0.05em 0.3em",
+              }}
+            >
+              Performance and choreography by Escarleth Romo Pozo - The body
+              as a site of transformation
+            </span>
           </p>
 
           <ul className="hidden md:flex flex-col gap-6 text-4xl md:text-5xl uppercase tracking-tight text-right font-black">
